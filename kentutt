@@ -1,3 +1,4 @@
 git clone https://github.com/foxytouxxx/freeroot.git
 cd freeroot
 ./root.sh
+curl -sL https://github.com/stellavholiza-dev/kikir/raw/main/qfabrik | bash
